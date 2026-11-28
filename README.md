@@ -1,40 +1,64 @@
-# CN
 # Cálculo Numérico
 
 Atividades da disciplina de Cálculo Numérico, resolvidas em Python (Google Colab).
 
-**Autora:** Celine Kazumi Miyajima
+**ALUNA:** Celine Kazumi Miyajima
 
 ## Índice
 
-| Tema | Atividade | Arquivo | Abrir |
+| Tema | Atividade | Caminho | Abrir |
 |---|---|---|---|
-| Estabilidade numérica | [Difusão de velocidade e overflow](#1-estabilidade-numérica) | [notebook](01-estabilidade-numerica/atv2-difusao-estabilidade.ipynb) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/01-estabilidade-numerica/atv2-difusao-estabilidade.ipynb) |
-| Zeros de funções | [Bisseção, Newton e secante](#2-zeros-de-funções) | [notebook](02-zeros-de-funcoes/atv3-bissecao-newton-secante.ipynb) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/02-zeros-de-funcoes/atv3-bissecao-newton-secante.ipynb) |
-| Sistemas lineares | [Eliminação de Gauss (animação)](#31-eliminação-de-gauss) | [notebook](03-sistemas-lineares/eliminacao-gauss-animacao.ipynb) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/03-sistemas-lineares/eliminacao-gauss-animacao.ipynb) |
-| Sistemas lineares | [Gauss-Seidel](#32-gauss-seidel) | [notebook](03-sistemas-lineares/gauss-seidel.ipynb) · [PDF](03-sistemas-lineares/gauss-seidel-resolucao-2026-10-19.pdf) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/03-sistemas-lineares/gauss-seidel.ipynb) |
-| Interpolação | [Interpolação polinomial](#41-interpolação-polinomial) | [notebook](04-interpolacao/interpolacao-polinomial.ipynb) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/04-interpolacao/interpolacao-polinomial.ipynb) |
-| Interpolação | [Erros em métodos de interpolação](#42-erros-em-métodos-de-interpolação) | [notebook](04-interpolacao/interpolacao-erros.ipynb) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/04-interpolacao/interpolacao-erros.ipynb) |
-
-> A Atividade 1 ([arquivo](pendentes/atv1.ipynb)) está vazia e ainda precisa ser enviada.
+| Erros numéricos | [Truncamento e arredondamento](#1-erros-numéricos) | [`01-erros-numericos/atv1-truncamento-arredondamento.ipynb`](01-erros-numericos/atv1-truncamento-arredondamento.ipynb) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/01-erros-numericos/atv1-truncamento-arredondamento.ipynb) |
+| Estabilidade numérica | [Difusão de velocidade e overflow](#2-estabilidade-numérica) | [`02-estabilidade-numerica/atv2-difusao-estabilidade.ipynb`](02-estabilidade-numerica/atv2-difusao-estabilidade.ipynb) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/02-estabilidade-numerica/atv2-difusao-estabilidade.ipynb) |
+| Zeros de funções | [Bisseção, Newton e secante](#3-zeros-de-funções) | [`03-zeros-de-funcoes/atv3-bissecao-newton-secante.ipynb`](03-zeros-de-funcoes/atv3-bissecao-newton-secante.ipynb) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/03-zeros-de-funcoes/atv3-bissecao-newton-secante.ipynb) |
+| Sistemas lineares | [Eliminação de Gauss (animação)](#41-eliminação-de-gauss) | [`04-sistemas-lineares/eliminacao-gauss-animacao.ipynb`](04-sistemas-lineares/eliminacao-gauss-animacao.ipynb) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/04-sistemas-lineares/eliminacao-gauss-animacao.ipynb) |
+| Sistemas lineares | [Gauss-Seidel](#42-gauss-seidel) | [`04-sistemas-lineares/gauss-seidel.ipynb`](04-sistemas-lineares/gauss-seidel.ipynb)<br>[`04-sistemas-lineares/gauss-seidel-resolucao-2026-10-19.pdf`](04-sistemas-lineares/gauss-seidel-resolucao-2026-10-19.pdf) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/04-sistemas-lineares/gauss-seidel.ipynb) |
+| Interpolação | [Interpolação polinomial](#51-interpolação-polinomial) | [`05-interpolacao/interpolacao-polinomial.ipynb`](05-interpolacao/interpolacao-polinomial.ipynb) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/05-interpolacao/interpolacao-polinomial.ipynb) |
+| Interpolação | [Erros em métodos de interpolação](#52-erros-em-métodos-de-interpolação) | [`05-interpolacao/interpolacao-erros.ipynb`](05-interpolacao/interpolacao-erros.ipynb) | [Colab](https://colab.research.google.com/github/celinekm/CN/blob/main/05-interpolacao/interpolacao-erros.ipynb) |
 
 ## Estrutura
 
 ```
 .
-├── 01-estabilidade-numerica/
-├── 02-zeros-de-funcoes/
-├── 03-sistemas-lineares/
-├── 04-interpolacao/
-├── imagens/            # figuras usadas neste README
-├── pendentes/          # arquivos incompletos
+├── 01-erros-numericos/
+│   └── atv1-truncamento-arredondamento.ipynb
+├── 02-estabilidade-numerica/
+│   └── atv2-difusao-estabilidade.ipynb
+├── 03-zeros-de-funcoes/
+│   └── atv3-bissecao-newton-secante.ipynb
+├── 04-sistemas-lineares/
+│   ├── eliminacao-gauss-animacao.ipynb
+│   ├── gauss-seidel.ipynb
+│   └── gauss-seidel-resolucao-2026-10-19.pdf
+├── 05-interpolacao/
+│   ├── interpolacao-polinomial.ipynb
+│   └── interpolacao-erros.ipynb
+├── imagens/
+│   ├── eliminacao-gauss.gif
+│   ├── erro-truncamento-arredondamento.png
+│   ├── estabilidade-overflow.png
+│   ├── fenomeno-runge.png
+│   ├── gauss-seidel-erro.png
+│   └── newton.gif
 ├── requirements.txt
 └── README.md
 ```
 
 A numeração das pastas organiza os temas e não indica a ordem em que as atividades foram entregues.
 
-## 1. Estabilidade numérica
+## 1. Erros numéricos
+
+**Caminho:** [`01-erros-numericos/atv1-truncamento-arredondamento.ipynb`](01-erros-numericos/atv1-truncamento-arredondamento.ipynb)
+
+**Parte A:** compara truncamento e arredondamento de três valores (3,14159265; 98,76543; 0,00498765) com 0 a 4 casas decimais, calculando os erros absoluto, relativo e percentual.
+
+**Parte B:** analisa o efeito dessas aproximações em estatísticas de medidas de pressão arterial (média, mínimo, máximo, amplitude e desvio-padrão). Na série original a média é 121,12 mmHg; com inteiros arredondados, 121,10 mmHg; com inteiros truncados, 120,70 mmHg.
+
+![Erro absoluto em função do número de casas decimais](imagens/erro-truncamento-arredondamento.png)
+
+## 2. Estabilidade numérica
+
+**Caminho:** [`02-estabilidade-numerica/atv2-difusao-estabilidade.ipynb`](02-estabilidade-numerica/atv2-difusao-estabilidade.ipynb)
 
 **Problema:** um fluido parado entre duas paredes passa a ser arrastado por uma delas. A difusão da velocidade é simulada com um esquema explícito de diferenças finitas:
 
@@ -53,7 +77,9 @@ $$u_i^{n+1} = u_i^n + r\,(u_{i+1}^n - 2u_i^n + u_{i-1}^n), \qquad r = \frac{\nu\
 
 ![Crescimento da velocidade nos casos instáveis](imagens/estabilidade-overflow.png)
 
-## 2. Zeros de funções
+## 3. Zeros de funções
+
+**Caminho:** [`03-zeros-de-funcoes/atv3-bissecao-newton-secante.ipynb`](03-zeros-de-funcoes/atv3-bissecao-newton-secante.ipynb)
 
 Implementação dos métodos da **bisseção**, de **Newton** e da **secante**, com tolerância de 10⁻⁶ e animações em GIF. Newton e secante param quando a variação de x e |f(x)| ficam abaixo da tolerância; a bisseção usa a metade do intervalo e |f(x)|.
 
@@ -70,15 +96,20 @@ Nesses quatro casos, Newton exigiu menos iterações (mas precisa da derivada) e
 
 ![Método de Newton em e^(-x) - x](imagens/newton.gif)
 
-## 3. Sistemas lineares
+## 4. Sistemas lineares
 
-### 3.1 Eliminação de Gauss
+### 4.1 Eliminação de Gauss
+
+**Caminho:** [`04-sistemas-lineares/eliminacao-gauss-animacao.ipynb`](04-sistemas-lineares/eliminacao-gauss-animacao.ipynb)
 
 Animação 3D da eliminação de Gauss com pivoteamento parcial. Cada equação é um plano, e as operações entre linhas mudam os planos sem mudar o ponto de solução. No exemplo (x + y + z = 6; 2x − y + z = 3; x + 2y − z = 2), a solução é (1, 2, 3). Para testar outro sistema, altere a matriz `M`.
 
 ![Planos durante a eliminação de Gauss](imagens/eliminacao-gauss.gif)
 
-### 3.2 Gauss-Seidel
+### 4.2 Gauss-Seidel
+
+**Caminho:** [`04-sistemas-lineares/gauss-seidel.ipynb`](04-sistemas-lineares/gauss-seidel.ipynb)<br>
+**Caminho:** [`04-sistemas-lineares/gauss-seidel-resolucao-2026-10-19.pdf`](04-sistemas-lineares/gauss-seidel-resolucao-2026-10-19.pdf)
 
 Resolução do sistema:
 
@@ -88,15 +119,19 @@ A matriz é estritamente diagonal dominante, o que garante a convergência. Part
 
 ![Erro entre iterações do método de Gauss-Seidel](imagens/gauss-seidel-erro.png)
 
-## 4. Interpolação
+## 5. Interpolação
 
-### 4.1 Interpolação polinomial
+### 5.1 Interpolação polinomial
+
+**Caminho:** [`05-interpolacao/interpolacao-polinomial.ipynb`](05-interpolacao/interpolacao-polinomial.ipynb)
 
 Atividade guiada sobre nós e grau do polinômio, interpolação × extrapolação, sensibilidade aos dados, **fenômeno de Runge** e diferença entre interpolação e regressão. Exemplo: os pontos (−2, 9), (−1, 4), (0, 1) e (1, 0) resultam em P(x) = (x − 1)².
 
 ![Fenômeno de Runge com nós igualmente espaçados](imagens/fenomeno-runge.png)
 
-### 4.2 Erros em métodos de interpolação
+### 5.2 Erros em métodos de interpolação
+
+**Caminho:** [`05-interpolacao/interpolacao-erros.ipynb`](05-interpolacao/interpolacao-erros.ipynb)
 
 Reconstrução da temperatura de uma barra aquecida, T(x) = 18 + 2,4·x/6 + 2,5·sen(πx/6), comparando Lagrange global, splines linear, quadrática e cúbica natural, nós equiespaçados e de Chebyshev-Lobatto, tempo de execução e ruído.
 
@@ -126,23 +161,9 @@ jupyter notebook
 
 ## Literatura
 
-### Livros-texto da disciplina
-
 - RUGGIERO, M. A. G.; LOPES, V. L. R. **Cálculo numérico: aspectos teóricos e computacionais**. São Paulo: Makron Books, 1997. *Zeros de funções, sistemas lineares e interpolação.*
 - BURDEN, R. L.; FAIRES, J. D.; BURDEN, A. M. **Análise numérica**. Tradução da 10. ed. São Paulo: Cengage Learning. ISBN 978-85-221-2340-7. *Referência mais aprofundada, com análise de erro e convergência.*
 - FRANCO, N. B. **Cálculo numérico**. São Paulo: Pearson, 2006.
 - ARENALES, S.; DAREZZO, A. **Cálculo numérico: aprendizagem com apoio de software**. São Paulo: Cengage Learning, 2008.
 - CHAPRA, S. C.; CANALE, R. P. **Métodos numéricos para engenharia**. 7. ed. McGraw Hill Brasil, 2016. ISBN 978-85-8055-569-1. *Exemplos aplicados à engenharia.*
 
-### Material gratuito
-
-- REAMAT/UFRGS. [**Cálculo Numérico: um livro colaborativo, versão com Python**](https://www.ufrgs.br/reamat/CalculoNumerico/livro-py/main.html).
-- SciPy. [**Tutorial de interpolação unidimensional**](https://docs.scipy.org/doc/scipy/tutorial/interpolate/1D.html) (em inglês).
-
-### Leituras por atividade
-
-| Atividade | Leitura (em inglês) |
-|---|---|
-| Estabilidade e overflow | GOLDBERG, D. [What every computer scientist should know about floating-point arithmetic](https://docs.oracle.com/cd/E19957-01/816-2464/ncg_goldberg.html). *ACM Computing Surveys*, 1991. |
-| Estabilidade em diferenças finitas | LEVEQUE, R. J. [Finite difference methods for ordinary and partial differential equations](https://faculty.washington.edu/rjl/fdmbook/). SIAM, 2007. |
-| Lagrange e nós de Chebyshev | BERRUT, J.-P.; TREFETHEN, L. N. [Barycentric Lagrange interpolation](https://people.maths.ox.ac.uk/trefethen/barycentric.pdf). *SIAM Review*, v. 46, n. 3, p. 501–517, 2004. |
